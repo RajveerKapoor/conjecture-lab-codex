@@ -1,0 +1,7 @@
+# Henning–Joos–Löwenstein–Sasse induced cycles conjecture
+
+Every finite simple cubic graph $G$ of order $n$ has a vertex set of size at least $n/2$ that induces a $2$-regular graph. Write $c_{\rm ind}(G)$ for the maximum size of such a set. Its induced components are cycles, with no edges between them.
+
+Henning, Joos, Löwenstein, and Sasse propose the statement as Conjecture 1 in *Induced Cycles in Graphs*. They prove $c_{\rm ind}(G)\ge(n+2)/4$ for cubic graphs and give a 12-vertex cubic graph with equality at the conjectured half-order bound. They also prove a stronger bound for claw-free cubic graphs. A 2026 preprint by Knor, Sedlar, and Škrekovski refutes two related conjectures on $(1,2)$-domination and explicitly leaves the induced cycles conjecture open in the full class. The literature check on 26 November 2026 IST found no subsequent resolution. [Original paper and Figure 6](https://arxiv.org/html/1406.0606v1) · [Knor, Sedlar, and Škrekovski, 2026](https://arxiv.org/html/2608.17851v2)
+
+The [partial result](equality-family.md) extends the original equality example to an infinite family of connected bridgeless cubic graphs. It uses a distinguished edge of the original graph and checks both configurations across the resulting two-vertex interface. Searches for an infinite equality family from this construction did not locate one. Priority remains undetermined. The lower bound for all cubic graphs remains open.

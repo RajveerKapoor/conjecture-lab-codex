@@ -16,5 +16,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Jeśmanowicz’s conjecture | Open in sources checked | [Statement and literature](conjectures/jesmanowicz/status.md) · [Gaussian factorization of all-even solutions](conjectures/jesmanowicz/gaussian-orientation.md) |
 | Sullivan’s second neighbourhood conjecture | Open in sources checked | [Statement and literature](conjectures/sullivan/status.md) · [Restrictions on minimal counterexamples](conjectures/sullivan/minimal-obstruction.md) |
 | Shen’s deficit conjecture | Equivalent to Caccetta–Häggkvist | [Statement, literature, and proof of equivalence](conjectures/shen-deficit/equivalence.md) |
+| Henning–Joos–Löwenstein–Sasse induced cycles conjecture | Open in sources checked | [Statement and literature](conjectures/henning-induced-cycles/status.md) · [Infinite equality family](conjectures/henning-induced-cycles/equality-family.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

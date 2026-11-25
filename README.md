@@ -8,6 +8,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 
 | Conjecture | Status | Notes |
 | --- | --- | --- |
-| Merino–Welsh conjecture | Open in sources checked | [Statement and literature](conjectures/merino-welsh/status.md) |
+| Merino–Welsh conjecture | Open in sources checked | [Statement and literature](conjectures/merino-welsh/status.md) · [Obstruction to a spanning-tree-local proof](conjectures/merino-welsh/permutation-tutte-obstruction.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

@@ -1,0 +1,13 @@
+# Codex Conjecture Lab
+
+A research log for named, open mathematical conjectures. Each target is the whole conjecture. The log tracks reductions, partial results, and gaps along with any complete arguments.
+
+Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **0**.
+
+## Research log
+
+| Conjecture | Status | Notes |
+| --- | --- | --- |
+| Merino–Welsh conjecture | Open in sources checked | [Statement and literature](conjectures/merino-welsh/status.md) |
+
+Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

@@ -13,5 +13,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Gallai’s path decomposition conjecture | Open in sources checked | [Statement and literature](conjectures/gallai/status.md) · [Exact path count across a bridge](conjectures/gallai/bridges.md) |
 | Caccetta–Häggkvist conjecture | Open in sources checked | [Statement and literature](conjectures/caccetta-haggkvist/status.md) · [Weighted and minimax reformulations](conjectures/caccetta-haggkvist/weighted-minimax.md) |
 | Shen’s local average outdegree conjecture | Full refutation, internally audited | [Statement and literature](conjectures/shen-local-average-outdegree/status.md) · [Counterexample family](conjectures/shen-local-average-outdegree/counterexamples.md) |
+| Jeśmanowicz’s conjecture | Open in sources checked | [Statement and literature](conjectures/jesmanowicz/status.md) · [Gaussian factorization of all-even solutions](conjectures/jesmanowicz/gaussian-orientation.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

@@ -4,7 +4,7 @@
 
 For a spanning tree $T$ of a connected multigraph $G$, its local basis exchange graph $H(G,T)$ has parts $T$ and $E(G)\setminus T$. A tree edge $e$ is adjacent to a non-tree edge $f$ precisely when $e$ belongs to the tree path between the endpoints of $f$. In a bipartite graph $H$ with ordered parts $A,B$, independently label each vertex uniformly in $[0,1]$ and call a vertex active if its label exceeds all its neighbors' labels. Write $i_A$ and $i_B$ for the two activity counts and $P_H(x,y)=\mathbb E[x^{i_A}y^{i_B}]$, with $0^0=1$. For the exchange graphs of $G$, with the tree part first, the ordinary Tutte polynomial is the sum of $P_{H(G,T)}$ over all spanning trees $T$. This is the permutation Tutte polynomial of Beke, Csáji, Csikvári and Pituk. [Permutation Tutte polynomial, Lemma 3.1 and Lemma 5.4](https://arxiv.org/html/2311.01936v3)
 
-The result below gives 2-vertex-connected planar loopless multigraphs $G$ and trees $T$ for which **both** $P_{H(G,T)}(2,0)$ and $P_{H(G,T)}(0,2)$ tend to zero. In every case $P_{H(G,T)}(1,1)=1$. This rules out a universal per-tree lower bound at either endpoint, even allowing the choice of endpoint to depend on the tree. Any route through these summands must account for contributions from other trees.
+The result below gives 2-vertex-connected planar loopless multigraphs $G$ and trees $T$ for which **both** $P_{H(G,T)}(2,0)$ and $P_{H(G,T)}(0,2)$ tend to zero. In every case $P_{H(G,T)}(1,1)=1$. A [second construction](permutation-tutte-simple.md) gives the same endpoint behavior in 2-connected simple graphs. This rules out a universal per-tree lower bound at either endpoint, even allowing the choice of endpoint to depend on the tree. Any route through these summands must account for contributions from other trees.
 
 ## An exchange graph with a small product
 
@@ -63,7 +63,7 @@ For an explicit witness, take $k=256$. Since $16\sqrt2/27<6/7$ and $(6/7)^5<1/2$
 
 ## Attribution and scope
 
-Beke, Csáji, Csikvári and Pituk introduced the permutation Tutte polynomial, its transfer to the ordinary Tutte polynomial, and the $H_{a,b,c}$ family including its product counterexamples. The calculation here uses their family and gives an analytic decay estimate, an explicit graphic realization, and a 2-connected planar realization in which both endpoints decay. Searches for these graphic constructions found no prior source in the literature checked on 26 November 2026 IST. There is no claim of priority. The example uses parallel edges. It does not settle the approach for simple graphs or the sums over trees in any graph class. [Permutation Tutte polynomial](https://arxiv.org/html/2311.01936v3)
+Beke, Csáji, Csikvári and Pituk introduced the permutation Tutte polynomial, its transfer to the ordinary Tutte polynomial, and the $H_{a,b,c}$ family including its product counterexamples. The calculation here uses their family and gives an analytic decay estimate, an explicit graphic realization, and a 2-connected planar realization in which both endpoints decay. Searches for these graphic constructions found no prior source in the literature checked on 26 November 2026 IST. There is no claim of priority. The planar construction allows parallel edges, and the graph-wide sum over trees remains the open step. [Permutation Tutte polynomial](https://arxiv.org/html/2311.01936v3)
 
 ## Audit
 

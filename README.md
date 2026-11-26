@@ -40,5 +40,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Jones’s cycle-packing conjecture | Open in sources checked | [Statement and literature](conjectures/jones-cycle-packing/status.md) · [Reduction across separating triangles](conjectures/jones-cycle-packing/triangle-sums.md) |
 | Arvind–Cameron–Ma–Maslova commuting-graph recognition conjecture | Open in sources checked | [Statement and literature](conjectures/commuting-graph-recognition/status.md) · [Centralizer decomposition and recognition for uniform cliques](conjectures/commuting-graph-recognition/uniform-cliques.md) |
 | Tuza’s conjecture | Open in sources checked | [Statement and literature](conjectures/tuza/status.md) · [Reduction across shared triangles](conjectures/tuza/triangle-separators.md) |
+| Alon–McDiarmid–Molloy cycle-packing conjecture | Open in sources checked | [Statement and literature](conjectures/alon-mcdiarmid-molloy/status.md) · [Complement symmetry, splitting, and extremal feedback sets](conjectures/alon-mcdiarmid-molloy/reductions.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

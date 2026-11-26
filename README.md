@@ -2,7 +2,7 @@
 
 A research log for named, open mathematical conjectures. Each target is the whole conjecture. The log tracks reductions, partial results, and gaps along with any complete arguments.
 
-Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **1**. Priority and external review remain open for the recorded refutation.
+Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **2**. Priority and external review remain open for both refutations.
 
 ## Research log
 
@@ -19,5 +19,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Henning–Joos–Löwenstein–Sasse induced cycles conjecture | Open in sources checked | [Statement and literature](conjectures/henning-induced-cycles/status.md) · [Infinite equality family](conjectures/henning-induced-cycles/equality-family.md) |
 | Woodall’s conjecture | Open in sources checked | [Statement and literature](conjectures/woodall/status.md) · [Dijoin packing for reachability chains of nonzero residues](conjectures/woodall/reachability-chain.md) |
 | Akiyama–Watanabe conjecture | Open in sources checked | [Statement and literature](conjectures/akiyama-watanabe/status.md) · [Exact induced forest size for cube partitions](conjectures/akiyama-watanabe/cube-decomposition.md) |
+| Vertex-deletion conjecture for upper orientable total domination | Full refutation, internally audited | [Statement and literature](conjectures/orientable-total-domination-deletion/status.md) · [Counterexample family and sharp replacement bound](conjectures/orientable-total-domination-deletion/refutation.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

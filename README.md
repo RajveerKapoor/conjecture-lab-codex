@@ -34,5 +34,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Esperet–Mazzuoccolo–Tarsi quasi-bisection conjecture | Open in sources checked | [Statement and literature](conjectures/quasi-bisection/status.md) · [Odd-cycle interaction bound](conjectures/quasi-bisection/factor-interactions.md) |
 | Borodin’s degenerate five-colouring conjecture | Open in sources checked | [Statement and literature](conjectures/borodin-degenerate-colouring/status.md) · [Bipartite colour palettes and forest diagonals](conjectures/borodin-degenerate-colouring/forest-diagonals.md) |
 | Gyárfás’s monochromatic double-star conjecture | Open in sources checked | [Statement and literature](conjectures/gyarfas-double-star/status.md) · [Sharp minimum-degree bound](conjectures/gyarfas-double-star/minimum-degree.md) |
+| Yokoi’s Rainbow Arborescence Conjecture | Open in sources checked | [Statement and literature](conjectures/rainbow-arborescence/status.md) · [Block reduction and cactus graphs](conjectures/rainbow-arborescence/block-reduction.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

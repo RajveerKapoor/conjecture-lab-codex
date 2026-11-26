@@ -26,5 +26,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Boyer–Goddard–Henning domination–isolation conjecture | Open in sources checked | [Statement and literature](conjectures/boyer-goddard-henning/status.md) · [Exact extension formula and matching obstruction](conjectures/boyer-goddard-henning/matching-obstruction.md) |
 | Guo–Kang–Zwaneveld reversal conjecture | Open in sources checked | [Statement and literature](conjectures/seymour-tight-reversal/status.md) · [Acyclic neighbourhoods and module reduction](conjectures/seymour-tight-reversal/reductions.md) |
 | Graham’s tree reconstruction conjecture | Open in sources checked | [Statement and literature](conjectures/graham/status.md) · [Reconstruction with two branch vertices](conjectures/graham/two-branch-vertices.md) |
+| Bondy–Chen–Manalastas cyclic spanning subdigraph conjecture | Open in sources checked | [Statement and literature](conjectures/cyclic-spanning/status.md) · [Exact rank for blow-ups of directed cycles](conjectures/cyclic-spanning/cycle-compositions.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

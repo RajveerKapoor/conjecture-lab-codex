@@ -28,5 +28,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Graham’s tree reconstruction conjecture | Open in sources checked | [Statement and literature](conjectures/graham/status.md) · [Reconstruction with two branch vertices](conjectures/graham/two-branch-vertices.md) |
 | Bondy–Chen–Manalastas cyclic spanning subdigraph conjecture | Open in sources checked | [Statement and literature](conjectures/cyclic-spanning/status.md) · [Exact rank for blow-ups of directed cycles](conjectures/cyclic-spanning/cycle-compositions.md) · [Compositions over a Hamiltonian quotient](conjectures/cyclic-spanning/hamiltonian-quotients.md) |
 | Luo–Hao–Zhang removable-edge characterization | Candidate refutation, exact source wording pending | [Explicit witness and source check](conjectures/removable-edge-chord/witness.md) |
+| Hoffmann-Ostenhof’s Black and White Cycle Conjecture | Open in sources checked | [Statement and literature](conjectures/black-white-cycles/status.md) · [Equivalent stronger conditions and reduction across small cuts](conjectures/black-white-cycles/cut-reductions.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

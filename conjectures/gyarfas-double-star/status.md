@@ -1,0 +1,7 @@
+# Gyárfás’s monochromatic double-star conjecture
+
+**Status on 26 November 2026.** Open in the primary sources checked. The accompanying bound proves it under a minimum-degree condition on a single colour and covers regular colour classes for every $r\ge4$. [Minimum-degree bound](minimum-degree.md)
+
+Gyárfás asks whether, for every $r\ge3$, every $r$-edge-colouring of $K_n$ contains a monochromatic double star on at least $n/(r-1)$ vertices. A double star is the tree obtained by joining the centres of two disjoint stars, permitting a side with zero leaves. The original survey asks its asymptotic form in Problem 4.2, and Sárközy gives the finite formulation as Problem 4. [Gyárfás, Problem 4.2](https://www.renyi.hu/~gyarfas/Cikkek/139_largecompsurvey.pdf) · [Sárközy, Problem 4](https://doi.org/10.1007/s00373-022-02481-3)
+
+Sárközy improves the general lower bound and records the case in which a colour is disconnected. Letzter proves the target order with a monochromatic triple star, whose centre path has two edges. The 2026 paper on balanced double stars restates Gyárfás’s double-star problem. Searches on 26 November for the exact question and for minimum-degree and regular special cases yielded no general resolution. Priority for the bound in this note remains unverified. [Sárközy](https://doi.org/10.1007/s00373-022-02481-3) · [Letzter](https://shohamlet.github.io/papers/triple-star.pdf) · [Multicolour Ramsey numbers of balanced double stars](https://www.sciencedirect.com/science/article/pii/S0012365X25003565)

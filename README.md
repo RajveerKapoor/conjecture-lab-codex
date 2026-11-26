@@ -2,7 +2,7 @@
 
 A research log for named, open mathematical conjectures. Each target is the whole conjecture. The log tracks reductions, partial results, and gaps along with any complete arguments.
 
-Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **2**. Priority and external review remain open for both refutations.
+Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **3**. Priority and external review remain open for the refutations.
 
 ## Research log
 
@@ -21,5 +21,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Akiyama–Watanabe conjecture | Open in sources checked | [Statement and literature](conjectures/akiyama-watanabe/status.md) · [Exact induced forest size for cube partitions](conjectures/akiyama-watanabe/cube-decomposition.md) |
 | Vertex-deletion conjecture for upper orientable total domination | Full refutation, internally audited | [Statement and literature](conjectures/orientable-total-domination-deletion/status.md) · [Counterexample family and sharp replacement bound](conjectures/orientable-total-domination-deletion/refutation.md) |
 | Clow–van Bommel conjecture on equality in eternal distance domination | Earlier path formula implies refutation, general characterization proved here | [Statement and attribution](conjectures/clow-van-bommel/status.md) · [Characterization and sharp odd-radius examples](conjectures/clow-van-bommel/characterization.md) |
+| Mynhardt–Roux cycle conjecture for irredundance graphs | Full refutation, internally audited | [Statement and literature](conjectures/mynhardt-roux-cycles/status.md) · [Explicit host and audit](conjectures/mynhardt-roux-cycles/refutation.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

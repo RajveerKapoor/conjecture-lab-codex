@@ -24,5 +24,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Mynhardt–Roux cycle conjecture for irredundance graphs | Full refutation, internally audited | [Statement and literature](conjectures/mynhardt-roux-cycles/status.md) · [Explicit host and audit](conjectures/mynhardt-roux-cycles/refutation.md) |
 | Thomassen’s chord conjecture | Open in sources checked | [Statement and literature](conjectures/thomassen-chord/status.md) · [Contraction and attachment components](conjectures/thomassen-chord/attachment-components.md) |
 | Boyer–Goddard–Henning domination–isolation conjecture | Open in sources checked | [Statement and literature](conjectures/boyer-goddard-henning/status.md) · [Exact extension formula and matching obstruction](conjectures/boyer-goddard-henning/matching-obstruction.md) |
+| Guo–Kang–Zwaneveld reversal conjecture | Open in sources checked | [Statement and literature](conjectures/seymour-tight-reversal/status.md) · [Acyclic neighbourhoods and module reduction](conjectures/seymour-tight-reversal/reductions.md) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

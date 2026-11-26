@@ -1,0 +1,7 @@
+# Graham’s tree reconstruction conjecture
+
+**Status on 26 November 2026.** Open in the primary sources checked. [Partial reconstruction with two branch vertices](two-branch-vertices.md).
+
+Ronald Graham conjectured that a finite tree $T$ is determined up to isomorphism by the sequence $a_j(T)=|V(L^j(T))|$ for $j\ge0$, with $L$ the line-graph operator. Cooper, Kay and Swifton use support sets in iterated line graphs to separate many caterpillars. Weatherspoon and Zeilberger give an experimental investigation. Ferudun’s October 2026 preprint reconstructs spiders within their class with a sharp prefix length and also reconstructs three-leaf trees among all trees. [Cooper, Kay and Swifton](https://people.math.sc.edu/cooper/treerecon.pdf) · [Weatherspoon and Zeilberger](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimPDF/treelineMay27_2025.pdf) · [Ferudun](https://doi.org/10.5281/zenodo.23437572)
+
+Searches on 26 November used the original name and variants of “Graham sequence,” “two branch vertices,” and “four leaves.” The inspected primary sources had no full resolution and did not give the specific arm-pairing formula below. The full text of the closely related chapter by King, Lane-Harvard and Milligan was unavailable for direct comparison. Priority for the present application remains unverified. [King, Lane-Harvard and Milligan](https://doi.org/10.1007/978-3-031-52969-6_27)

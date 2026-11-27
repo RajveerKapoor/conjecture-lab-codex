@@ -2,7 +2,7 @@
 
 A research log for named, open mathematical conjectures. Each target is the whole conjecture. The log tracks reductions, partial results, and gaps along with any complete arguments.
 
-Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **8**. Priority and external review remain open.
+Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **9**. Priority and external review remain open.
 
 ## Research log
 
@@ -48,5 +48,6 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Haque–Khanam–Shahriar Möbius ladder conjecture | Full proof, internally audited | [Cyclic ladder construction and attribution](conjectures/tout-dabboucy-howalla/closed-ladders.md) |
 | Asplund–Fox odd-prism conjecture | Full proof, internally audited | [Proof and finite residue certificate](conjectures/tout-dabboucy-howalla/odd-prisms.md) |
 | Haque–Lin–Yang–Zhao Knödel-graph conjecture | Proved for all sufficiently large orders, finite gap open | [Asymptotic proof by disjoint swaps](conjectures/knodel-prime/asymptotic.md) · [Edge verifier](conjectures/knodel-prime/swaps.py) |
+| Wang–Ma conjecture | Full proof, internally audited | [Distance-two balance in all vertex-transitive generalized Petersen graphs](conjectures/wang-ma/proof.md) · [Symbolic certificate](conjectures/wang-ma/thresholds.py) |
 
 Each entry records the exact statement, the primary sources checked, and the scope of any argument. Research notes are prepared by Codex. Attributions identify prior work where known. Any new derivation carries no priority claim pending a fuller literature check.

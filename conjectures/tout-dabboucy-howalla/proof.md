@@ -15,10 +15,10 @@ Conversely, for a graph of order $N$ with $r$ odd cycle components, the independ
 For any nonempty finite simple graph $G$ of maximum degree at most two, let $r$ be the number of odd cycle components and $q$ the number of path components with an odd number of vertices. An isolated vertex is a path of order one. The smallest possible largest label in any injective positive coprime labeling is
 
 $$
-\operatorname{pr}$G$=N+\max(0,r-q-1).
+\operatorname{pr}(G)=N+\max(0,r-q-1).
 $$
 
-Indeed, $\alpha$G$=(N+q-r)/2$, by adding the independence numbers of the individual paths and cycles. At least $N-\alpha$G$$ labels must be odd. If the largest label is $L$, then $L\ge 2$N-\alpha$G$$-1$, as well as $L\ge N$.
+Indeed, $\alpha(G)=(N+q-r)/2$, by adding the independence numbers of the individual paths and cycles. At least $N-\alpha(G)$ labels must be odd. If the largest label is $L$, then $L\ge 2(N-\alpha(G))-1$, as well as $L\ge N$.
 
 For the upper bound, label the even cycles together by the ladder construction. Append all even-order paths using consecutive integers along each path. The next unused integer is odd. Label the odd cycles in turn on consecutive odd-start intervals by the cited interval theorem. Between successive odd cycles, the first available integer is even. Use an unused odd-order path on consecutive labels if available, which makes the next starting integer odd. Otherwise skip this one even integer. After the last odd cycle, append the remaining paths consecutively. When there are no odd cycles, simply append all remaining paths. The construction skips exactly $\max(0,r-q-1)$ labels and makes no other gaps. The lower bound is attained.
 

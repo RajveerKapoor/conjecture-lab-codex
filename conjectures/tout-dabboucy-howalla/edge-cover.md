@@ -1,0 +1,17 @@
+# Vertex prime labelings and minimum edge covers
+
+In the convention of Deretsky, Lee and Mitchem, a vertex prime labeling assigns $1,\ldots,m$ bijectively to the $m$ edges, with gcd one among the edges incident to every vertex of degree at least two. Let $S$ consist of these vertices. For any finite simple graph with at least one edge, let $\rho$ be the fewest edges whose endpoints cover $S$.
+
+**Theorem.** The minimum possible largest label, allowing any distinct positive integers on the edges, is $\max(m,2\rho-1)$. Thus the graph admits a vertex prime labeling exactly when $\rho\le\lceil m/2\rceil$.
+
+At each vertex in $S$ some incident label must be odd. The odd-labeled edges therefore cover $S$. Since the largest label must accommodate at least $\rho$ odd integers and at least $m$ integers in all, the displayed expression is a lower bound.
+
+For the upper bound choose a minimum cover $F$. Form an auxiliary graph $H$ with one vertex per original edge. At each vertex in $S$ select two distinct incident edges, one in $F$, and join the corresponding vertices of $H$. Each original edge has two endpoints, each of which can create at most one adjacency incident to it. Thus $\Delta(H)\le2$. The $m-\rho$ vertices outside $F$ are independent in $H$. The [maximum-degree-two formula](proof.md#an-exact-minimum-for-graphs-of-maximum-degree-two) gives a coprime vertex labeling of $H$ with largest label $\max(m,2(m-\alpha(H))-1)\le\max(m,2\rho-1)$. At every original vertex in $S$ the two selected labels are relatively prime, hence all its incident labels have gcd one.
+
+Equivalently $\rho=|S|-\nu(G[S])$, where $\nu$ is the maximum matching size. Extend a maximum matching of $G[S]$ by choosing an incident edge at every unmatched vertex of $S$. This uses at most $|S|-\nu(G[S])$ edges. Conversely, assign every vertex of $S$ to one incident cover edge. Cover edges assigned two vertices give a matching in $G[S]$. Counting assignments gives $|S|\le |F|+\nu(G[S])$.
+
+## Relation to Lü's 2026 result
+
+Damei Lü (吕大梅) states in the abstract that a disconnected graph admits a vertex prime labeling exactly when at most one component is an odd cycle. On 2-regular graphs the numbering of edges around each cycle is equivalent to numbering vertices of the same cycle. Thus the published claim includes the Tout–Dabboucy–Howalla classification. Its full proof was unavailable in the journal preview. This repository excludes that conjecture from the count. [Lü, journal page, 21 July 2026](https://sdgc.cbpt.cnki.net/portal/journal/portal/client/paper/6d9c458435c9bde1f8dabb7d53a5ed3f)
+
+In the stated generality the necessity assertion fails. Take two triangles and a separate single edge. Give successive edges around the first triangle labels $1,2,3$, around the second $5,6,7$, and give the isolated edge label $4$. All consecutive labels on each triangle are coprime, including the closing pairs. The endpoints of the isolated edge have degree one. An example of minimum degree two is two triangles together with $K_4$. The two triangles need four cover edges, and $K_4$ needs two. With twelve edges in all the criterion holds. Explicitly give the triangles $1,2,3$ and $5,6,7$. On $K_4$ assign $9,11$ to a perfect matching and $4,8,10,12$ around the remaining four-cycle in that order. Each such vertex sees a power of two or 10, coprime to 9. Every other vertex has incident label 11 coprime to all four even labels. These examples concern the broader claim in the abstract. Both examples agree with the cycle-only theorem.

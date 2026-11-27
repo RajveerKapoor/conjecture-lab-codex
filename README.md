@@ -2,7 +2,7 @@
 
 A research log for named, open mathematical conjectures. Each target is the whole conjecture. The log tracks reductions, partial results, and gaps along with any complete arguments.
 
-Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **8**. Priority and external review remain open.
+Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). The earliest time allowed for considering completion is 05:35:20 IST, and the minimum resolution count is ten. Audited full resolutions so far **7**. Priority and external review remain open.
 
 ## Research log
 
@@ -43,7 +43,7 @@ Work began on 26 November 2026 at 00:35:20 IST (25 November at 19:05:20 UTC). Th
 | Alon–McDiarmid–Molloy cycle-packing conjecture | Open in sources checked | [Statement and literature](conjectures/alon-mcdiarmid-molloy/status.md) · [Complement symmetry, splitting, and extremal feedback sets](conjectures/alon-mcdiarmid-molloy/reductions.md) |
 | Chudnovsky–Seymour–Sullivan feedback-arc conjecture | Open in sources checked | [Statement and literature](conjectures/css-feedback/status.md) · [Exact substitution formula](conjectures/css-feedback/substitution.md) |
 | Reed’s directed-cut conjecture | Open in sources checked | [Statement and literature](conjectures/css-feedback/status.md#reeds-directed-cut-conjecture) · [Weighted equivalence and sufficient conditions](conjectures/css-feedback/substitution.md#weighted-cuts) |
-| Tout–Dabboucy–Howalla conjecture | Full proof from earlier theorems, internally audited | [Statement and attribution](conjectures/tout-dabboucy-howalla/status.md) · [Proof and exact minimum coprime number for maximum degree two](conjectures/tout-dabboucy-howalla/proof.md) |
+| Tout–Dabboucy–Howalla conjecture | Earlier claim by Lü, independent proof excluded from count | [Statement and attribution](conjectures/tout-dabboucy-howalla/status.md) · [Proof and exact minimum coprime number for maximum degree two](conjectures/tout-dabboucy-howalla/proof.md) · [Exact criterion for vertex prime edge labelings](conjectures/tout-dabboucy-howalla/edge-cover.md) |
 | Diefenderfer–Ernst–Hastings–Heath–Prawzinsky–Preston–Rushall–White–Whittemore prism conjecture | Full proof, internally audited | [Cyclic ladder construction and attribution](conjectures/tout-dabboucy-howalla/closed-ladders.md) |
 | Haque–Khanam–Shahriar Möbius ladder conjecture | Full proof, internally audited | [Cyclic ladder construction and attribution](conjectures/tout-dabboucy-howalla/closed-ladders.md) |
 

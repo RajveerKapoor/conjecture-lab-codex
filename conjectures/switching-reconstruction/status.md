@@ -1,6 +1,6 @@
 # Stanley’s switching reconstruction conjecture
 
-**Status on 26 November 2026.** Open in the primary sources checked. The accompanying note gives a reconstruction criterion based on the adjacencies that are fixed across labelled copies in a switching class. [Fixed-adjacency criterion](fixed-adjacencies.md)
+**Status on 27 November 2026.** Open in the primary sources checked. The lab proves reconstructibility when the Seidel matrix has distinct eigenvalues. The proof treats every order at least five and uses earlier results at small orders. A separate criterion uses adjacencies fixed across labelled copies in the switching class. [Simple Seidel spectrum](simple-spectrum.md) · [Fixed-adjacency criterion](fixed-adjacencies.md)
 
 Switching a vertex of a finite simple graph exchanges its neighbours and non-neighbours among the other vertices. Stanley asks whether every graph on at least five vertices is determined up to isomorphism by the multiset of graphs obtained by switching each individual vertex. His 1985 paper proves the conjecture when the order is not divisible by four and describes four-vertex counterexamples to the unrestricted version. [Stanley’s paper](https://math.mit.edu/~rstan/pubs/pubfiles/63.pdf)
 
